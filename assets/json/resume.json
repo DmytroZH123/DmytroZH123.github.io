@@ -36,7 +36,7 @@
       "position": "Visiting Researcher",
       "url": "https://www.cam.ac.uk/",
       "startDate": "2026-07-01",
-      "endDate": "2026-12-01",
+      "endDate": "current",
       "summary": "",
       "highlights": ["Human-Computer Interaction", "Data Visualization", "LLM Value Visualization"]
     },
@@ -45,7 +45,7 @@
       "position": "Visiting Researcher",
       "url": "https://www.imperial.ac.uk/",
       "startDate": "2026-03-01",
-      "endDate": "2026-08-01",
+      "endDate": "2026-09-01",
       "summary": "",
       "highlights": ["Malware Research", "Dataset Labelling", "Noise Estimation"]
     },
@@ -227,6 +227,11 @@
     }
   ],
   "awards": [
+    {
+      "title": "AI Village Data Exploration Grant Sage Inc",
+      "date": "2026",
+      "summary": "Fully funded investigation how human-centered values (namely, Privacy, Informed Consent, Autonomy, Universal Usability, and Courtesy) are represented across AI Village agents' chats and long-term memories."
+    },
     {
       "title": "Full Scholarship EAGxNordics",
       "date": "2026",
